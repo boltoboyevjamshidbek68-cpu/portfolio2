@@ -1,0 +1,144 @@
+
+<!doctype html>
+<html lang="uz" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JimiDev</title>
+  <meta name="description" content="Jimi — Backend Node.js developer. Creative, fast, and production-ready.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <canvas id="bg" aria-hidden="true"></canvas>
+
+  <header class="container nav">
+    <div class="brand">
+      <div class="logo">  J</div>
+      <div class="title">
+        <strong>Jamshidbek</strong>
+        <span>Backend Node.js Developer</span>
+      </div>
+    </div>
+    <nav class="links">
+      <a href="#projects">Loyihalar</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">Men haqimda</a>
+      <a href="#contact">Aloqa</a>
+    </nav>
+    <button id="themeToggle" class="btn ghost" aria-label="Toggle theme">🌙</button>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <div class="hero-left">
+        <h1 class="mega">Qattiq mehnat,uyqusiz tunlar va natija.</h1>
+        <p class="lead">8 oylik tajriba, lekin ishlab chiqarish mentaliteti bilan: <b>Express</b>, <b>Mongo</b>, <b>JWT</b>, <b>REST</b>,<b>PostgreSQL</b>,<b>NestJS</b> Tez, toza, xavfsiz.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">Portfolioni ko'rish</a>
+          <a class="btn" href="#contact">Ish beruvchi? Gaplashamiz</a>
+        </div>
+        <div class="badges">
+          <span>Express</span><span>Node.js</span><span>MongoDB</span><span>JWT</span><span>PM2</span>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="card glass floating">
+          <div class="stat">
+            <div class="num" id="stat-projects">12</div>
+            <div class="lbl">Loyiha</div>
+          </div>
+          <div class="stat">
+            <div class="num" id="stat-uptime">99.9%</div>
+            <div class="lbl">Uptime</div>
+          </div>
+          <div class="stat">
+            <div class="num" id="stat-speed">~80ms</div>
+            <div class="lbl">API Latency</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="container section">
+      <div class="section-head">
+        <h2>Loyihalar</h2>
+        <p class="muted">Ishlagan ishlarimdan eng yaxshilari</p>
+      </div>
+      <div class="grid cards" id="projectGrid">
+        <!-- Cards injected by JS -->
+      </div>
+    </section>
+
+    <section id="skills" class="container section">
+      <div class="section-head">
+        <h2>Skills</h2>
+        <p class="muted">Stack va asboblar</p>
+      </div>
+      <div class="grid skills">
+        <div class="chip">Node.js</div>
+        <div class="chip">Express</div>
+        <div class="chip">MongoDB</div>
+        <div class="chip">JWT/Auth</div>
+        <div class="chip">REST API</div>
+        <div class="chip">PM2</div>
+        <div class="chip">Nginx</div>
+        <div class="chip">Docker (basic)</div>
+        <div class="chip">Git/GitHub</div>
+        <div class="chip">Vite/React (basic)</div>
+      </div>
+    </section>
+
+    <section id="about" class="container section about">
+      <div class="section-head">
+        <h2>Men haqimda</h2>
+      </div>
+      <div class="about-wrap">
+        <div class="card glass">
+          <p>Men — Jamshidbek. Node.js backendga oshufta. Kode tozaligi, xavfsizlik va tezlik — 3ta prinsipim. Kichikdan boshlab <b>production</b> standartda yozaman va deploy’ni ham bilaman.</p>
+          <ul class="ticks">
+            <li>Clean Architecture tushunchasi</li>
+            <li>Env, Logger, Rate-limit</li>
+            <li>CI/CD bilan qiziqaman</li>
+          </ul>
+        </div>
+        <div class="timeline card">
+          <div class="row"><span>2025</span><b>Todo/CRUD tizimlari</b></div>
+          <div class="row"><span>2025</span><b>Auth + JWT loyihalar</b></div>
+          <div class="row"><span>2025</span><b>File upload & static</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container section">
+      <div class="section-head">
+        <h2>Aloqa</h2>
+        <p class="muted">Email qoldiring — qaytamiz</p>
+      </div>
+ <form action="https://formspree.io/f/movooqea" method="POST">
+  <label>
+    Email:
+    <input type="email" name="email" required />
+  </label>
+
+  <label>
+    Xabar:
+    <textarea name="message" required></textarea>
+  </label>
+
+  <button type="submit">Yuborish</button>
+</form>
+
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <span>© <span id="year"></span> JimiDev</span>
+    <a href="/api/health" class="muted">API Health</a>
+  </footer>
+
+  <script src="/assets/app.js"></script>
+</body>
+</html>
